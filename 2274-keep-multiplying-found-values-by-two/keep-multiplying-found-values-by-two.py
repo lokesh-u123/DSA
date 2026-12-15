@@ -10,10 +10,9 @@ class Solution:
 
             # if original_count not in nums:
             #     return original_count
-            new_nums=sorted(nums)
-            for i in new_nums:
-                if i==original_count:
-                    original_count=i*2
+            #new_nums=sorted(nums)
+            while original_count in nums:
+                original_count=original_count*2
             
                 
         return original_count        
